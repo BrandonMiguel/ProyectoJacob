@@ -1,2 +1,3 @@
 projectjacob 
 ahora vamos a aprender a hacerlo pero desde un editor de codigo
+ahora añadiendo info desde github no desde la terminal
